@@ -115,4 +115,9 @@
   (fp_line (start 10.835 -13.8) (end -10.835 -13.8) (layer F.CrtYd) (width 0.05))
   (fp_circle (center -11.585 -3.6) (end -11.485 -3.6) (layer F.SilkS) (width 0.2))
   (fp_circle (center -11.585 -3.6) (end -11.485 -3.6) (layer F.Fab) (width 0.2))
+  (model "${KIPRJMOD}/lib/3dmodels/DWM3001C.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )
