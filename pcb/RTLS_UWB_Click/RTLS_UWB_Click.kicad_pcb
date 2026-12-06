@@ -4899,7 +4899,7 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "eb2e95ef-7cc7-45aa-ac3a-164558ca9581")
-		(at 105.3 94.5)
+		(at 104.75 93.5)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID1"
@@ -5005,7 +5005,7 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "ecfc3250-aa92-4e27-80bf-7cd33cd2a5cb")
-		(at 120 93)
+		(at 120.5 71.5)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID2"
@@ -9473,7 +9473,7 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "B.Cu")
 		(uuid "648ece70-4313-4559-a083-356efe098d1b")
-		(at 120.3 80.8)
+		(at 105.25 93.5)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID3"
@@ -16669,6 +16669,123 @@
 			)
 		)
 	)
+	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
+		(layer "B.Cu")
+		(uuid "fceda613-4544-4984-a2ae-9dd8a86fe397")
+		(at 119.5 61.75)
+		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
+		(tags "fiducial")
+		(property "Reference" "FID4"
+			(at 0 1.95 180)
+			(layer "B.SilkS")
+			(uuid "79dfc8e5-99c6-4d78-b3d2-d06dd8b3ee26")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 -1.95 180)
+			(layer "B.Fab")
+			(uuid "9ed251fe-beea-42de-a51c-200893dfac5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "46044307-9eb9-4bd1-8c3d-3b13278d0177")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b4a7bd5d-5d3b-4bb1-8411-a3fe99b90b67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "KiLib_Generator" "fiducial"
+			(at 0 0 180)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "9ad8201e-c0e1-4cab-8239-dbc2cbb212ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/f8c4a458-f1a7-4103-8489-bf8320b14479")
+		(sheetname "/")
+		(sheetfile "RTLS_UWB_Click.kicad_sch")
+		(attr smd exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 1.25 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "ba564d8e-2f24-45f1-9f89-65485bad1b21")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "85c99e24-779b-4fe0-bb7b-301f704042d8")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(uuid "bf0740f0-cae6-4122-b7e4-a1ac4de8e232")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+				(justify mirror)
+			)
+		)
+		(pad "" smd circle
+			(at 0 0)
+			(size 1 1)
+			(property pad_prop_fiducial_glob)
+			(layers "B.Cu" "B.Mask")
+			(solder_mask_margin 0.5)
+			(clearance 0.6)
+			(uuid "641ca8c7-3a87-4c0f-b3fd-8a8607286378")
+		)
+		(embedded_fonts no)
+	)
 	(gr_arc
 		(start 100 51.27)
 		(mid 100.372 50.372)
@@ -16700,16 +16817,6 @@
 		(layer "Edge.Cuts")
 		(uuid "296d850e-4736-4bbf-a64c-219dad2f6f74")
 	)
-	(gr_line
-		(start 122.86 98.26)
-		(end 100 98.26)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "392b2160-d716-4477-860b-6e9bc4660bd0")
-	)
 	(gr_arc
 		(start 124.13 50)
 		(mid 125.028 50.372)
@@ -16723,7 +16830,7 @@
 	)
 	(gr_line
 		(start 125.4 51.27)
-		(end 125.4 95.72)
+		(end 125.4 98.26)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -16732,14 +16839,14 @@
 		(uuid "193bc684-a7af-419b-8421-b1558396aed7")
 	)
 	(gr_line
-		(start 125.4 95.72)
-		(end 122.86 98.26)
+		(start 125.4 98.26)
+		(end 100 98.26)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "fa87223a-d1ef-4418-bc42-15c487b9313c")
+		(uuid "392b2160-d716-4477-860b-6e9bc4660bd0")
 	)
 	(gr_text "Contorno RTLS UWB Click (25,4 x 48,26 mm)\ntomado de RTLS_UWB_Click_v100.dxf"
 		(at 100 46 0)

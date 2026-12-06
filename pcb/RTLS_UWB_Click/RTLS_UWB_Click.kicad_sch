@@ -299,7 +299,7 @@
 		)
 		(uuid "ab6a9c9c-8f7d-4e82-a6df-63c46a2601db")
 	)
-	(text "Fiduciales en la cara superior.\nH1: agujero M2 (no está en la original)."
+	(text "Fiduciales: FID1-FID2 cara superior, FID3-FID4 cara inferior\n(IPC-2221B: >= 2 en diagonal por cara, >= 4,75 mm del borde).\nH1: agujero M2 (no está en la original)."
 		(exclude_from_sim no)
 		(at 185.42 148.59 0)
 		(effects
@@ -1278,4 +1278,81 @@
 		)
 	)
 	(embedded_fonts no)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 226.06 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8c4a458-f1a7-4103-8489-bf8320b14479")
+		(property "Reference" "FID4"
+			(at 228.6 142.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 228.6 143.5099 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 226.06 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 226.06 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "RTLS_UWB_Click"
+				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
+					(reference "FID4")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

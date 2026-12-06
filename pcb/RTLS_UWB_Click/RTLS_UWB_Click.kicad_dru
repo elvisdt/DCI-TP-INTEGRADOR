@@ -1,0 +1,46 @@
+(version 1)
+# Reglas personalizadas de RTLS UWB Click (réplica de MikroE MIKROE-6863).
+# Fabricante de referencia: JLCPCB (alternativas PCBWay y NextPCB), 2 capas,
+# FR-4 1,6 mm, cobre 1 oz. Las reglas generales (pista, vía, agujeros, borde,
+# serigrafía) están en Archivo -> Configuración de la placa -> Restricciones
+# y Clases de red. Este archivo solo tiene las EXCEPCIONES justificadas.
+
+# --- 1. Borde de la placa: headers mikroBUS --------------------------------
+# Regla general: cobre a 0,5 mm del borde (IPC-2222B 10.1.1).
+# El estándar mikroBUS fija los headers a 1,27 mm del borde, y el cobre del
+# pad queda a 0,42 mm. IPC-2222B 10.1.1 exceptúa los conectores; el mínimo
+# del fabricante es de 0,2 a 0,25 mm.
+(rule "Borde: headers mikroBUS"
+	(constraint edge_clearance (min 0.4mm))
+	(condition "A.memberOfFootprint('J301') || A.memberOfFootprint('J302')"))
+
+# --- 2. USB-C: pads GND contra los agujeros de posicionamiento -------------
+# Regla general: cobre a 0,3 mm de un agujero.
+# La huella del fabricante (GCT USB4105) pone los pads GND a 0,19 mm de los
+# agujeros sin metalizar del propio conector. No se modifica la huella
+# recomendada por el fabricante.
+(rule "USB-C: pads GND contra NPTH de posicionamiento"
+	(constraint hole_clearance (min 0.19mm))
+	(condition "A.memberOfFootprint('J101') && B.memberOfFootprint('J101')"))
+
+# --- 3. Componentes de paso fino (0,5 mm) ---------------------------------
+# Regla general: separación de 0,25 mm (clase Default).
+# El DFN del cargador (U101) tiene 0,20 mm entre pads, y el USB-C (J101) es de
+# paso 0,5 mm. Solo dentro de su courtyard se baja a 0,20 mm (el doble del
+# mínimo del fabricante), y se permite estrechar la pista a 0,2 mm al salir
+# del pad (neck-down).
+(rule "Paso fino: separación"
+	(constraint clearance (min 0.2mm))
+	(condition "A.intersectsCourtyard('U101') || A.intersectsCourtyard('J101')"))
+
+(rule "Paso fino: ancho de pista"
+	(constraint track_width (min 0.2mm) (opt 0.25mm))
+	(condition "A.intersectsCourtyard('U101') || A.intersectsCourtyard('J101') || A.intersectsCourtyard('U102')"))
+
+# --- 4. Par diferencial USB 2.0 Full Speed --------------------------------
+# A 12 Mbit/s no hace falta impedancia controlada. D+ y D- se rutean juntos,
+# cortos y con casi el mismo largo (diferencia máxima de 1 mm).
+(rule "USB D+/D-: acople y desbalance"
+	(condition "A.inDiffPair('/10_Power/USB_*')")
+	(constraint diff_pair_gap (min 0.15mm) (opt 0.2mm) (max 0.3mm))
+	(constraint skew (max 1mm)))
