@@ -38,9 +38,28 @@
 	(condition "A.intersectsCourtyard('U101') || A.intersectsCourtyard('J101') || A.intersectsCourtyard('U102')"))
 
 # --- 4. Par diferencial USB 2.0 Full Speed --------------------------------
-# A 12 Mbit/s no hace falta impedancia controlada. D+ y D- se rutean juntos,
-# cortos y con casi el mismo largo (diferencia máxima de 1 mm).
-(rule "USB D+/D-: acople y desbalance"
-	(condition "A.inDiffPair('/10_Power/USB_*')")
-	(constraint diff_pair_gap (min 0.15mm) (opt 0.2mm) (max 0.3mm))
-	(constraint skew (max 1mm)))
+# A 12 Mbit/s no hace falta impedancia controlada. D+ y D- se rutean juntos
+# y cortos. Dentro de los courtyards de J101 y U102 (abanico de salida de los
+# pines) el par se separa por fuerza, así que el gap se controla fuera de ellos.
+(rule "USB D+/D-: acople"
+	(condition "A.inDiffPair('/10_Power/USB_*') && !A.intersectsArea('USB_FANOUT_U102') && !A.intersectsArea('USB_FANOUT_U201')")
+	(constraint diff_pair_gap (min 0.15mm) (opt 0.2mm) (max 0.3mm)))
+
+# Desbalance: el USB-C intercala D+/D- (A6/B6 y A7/B7) y el USBLC6 tiene D+ y
+# D- del mismo lado, así que D+ da un rodeo. 5 mm son unos 33 ps, menos del 1 %
+# del tiempo de subida mínimo de Full Speed (4 ns, USB 2.0 sección 7.1.2.1).
+(rule "USB D+/D-: desbalance (conector a U102)"
+	(condition "A.inDiffPair('/10_Power/USB_D*')")
+	(constraint skew (max 5mm)))
+
+(rule "USB P/N: desbalance (U102 al módulo)"
+	(condition "A.NetName == '/10_Power/USB_P' || A.NetName == '/10_Power/USB_N'")
+	(constraint skew (max 5mm)))
+
+# --- 5. Alivio térmico en pads GND de paso fino -----------------------------
+# Regla general: 2 rayos como mínimo (IPC-2222A 9.1.2). En J101, U101 y U102 los
+# pads vecinos están a 0,2 mm y no entra un segundo rayo. Los pads GND de J101
+# además van unidos por pista a las patas de blindaje (PTH a GND).
+(rule "Paso fino: alivio con 1 rayo"
+	(constraint min_resolved_spokes 1)
+	(condition "A.memberOfFootprint('J101') || A.memberOfFootprint('U101') || A.memberOfFootprint('U102')"))

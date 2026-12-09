@@ -4507,7 +4507,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 57.15) (xy 85.09 57.15)
+			(xy 49.53 57.15) (xy 57.15 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4887,7 +4887,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 54.61) (xy 85.09 54.61)
+			(xy 49.53 54.61) (xy 57.15 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5105,6 +5105,46 @@
 		)
 		(uuid "fe400ebb-9afc-4a16-9092-0d5152e91497")
 	)
+	(wire
+		(pts
+			(xy 80.01 54.61) (xy 85.09 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fbaffce-5cd8-4b99-8678-b31d4ee15a93")
+	)
+	(wire
+		(pts
+			(xy 80.01 57.15) (xy 85.09 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbeaeabc-1788-4db4-9d69-5ef1c86af0b2")
+	)
+	(label "USB_D+"
+		(at 80.01 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7d11f5a-827d-4c6f-b0bf-b5e11b0371d4")
+	)
+	(label "USB_D-"
+		(at 80.01 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97e23b9a-50d9-4bb5-8c73-1b6bb6a6111c")
+	)
 	(label "USB_D+"
 		(at 57.15 57.15 0)
 		(effects
@@ -5145,7 +5185,7 @@
 		)
 		(uuid "eb38732b-9765-4614-8c8d-d955edd76c3f")
 	)
-	(hierarchical_label "USB_P"
+	(hierarchical_label "USB_N"
 		(shape bidirectional)
 		(at 100.33 57.15 0)
 		(effects
@@ -5156,7 +5196,7 @@
 		)
 		(uuid "f55a4f62-6243-4a0d-a59c-9f7dbe3f2415")
 	)
-	(hierarchical_label "USB_N"
+	(hierarchical_label "USB_P"
 		(shape bidirectional)
 		(at 100.33 54.61 0)
 		(effects
