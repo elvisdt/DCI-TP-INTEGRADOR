@@ -299,7 +299,7 @@
 		)
 		(uuid "ab6a9c9c-8f7d-4e82-a6df-63c46a2601db")
 	)
-	(text "Fiduciales: FID1-FID2 cara superior, FID3-FID4 cara inferior\n(IPC-2221B: >= 2 en diagonal por cara, >= 4,75 mm del borde).\nH1: agujero M2 (no está en la original)."
+	(text "Fiduciales: FID1-FID3 cara superior, FID4-FID6 cara inferior\n(3 por cara, triángulo amplio, >= 4,75 mm del borde). Sin agujero de sujeción:\nla placa se fija con los headers mikroBUS, como la original."
 		(exclude_from_sim no)
 		(at 185.42 148.59 0)
 		(effects
@@ -661,7 +661,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "Mechanical:Fiducial")
 		(at 233.68 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -671,8 +671,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ab8559fe-ecdd-4662-b762-5f60c598b758")
-		(property "Reference" "H1"
+		(uuid "f338a6fe-469b-44d0-bc91-d040170a527a")
+		(property "Reference" "FID3"
 			(at 236.22 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -683,7 +683,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
+		(property "Value" "Fiducial"
 			(at 236.22 143.5099 0)
 			(hide yes)
 			(show_name no)
@@ -695,7 +695,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 233.68 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -717,7 +717,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" "Fiducial Marker"
 			(at 233.68 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -731,7 +731,84 @@
 		(instances
 			(project "RTLS_UWB_Click"
 				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
-					(reference "H1")
+					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 243.84 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a61c448-7256-443d-8d4a-cc5de6bf36cb")
+		(property "Reference" "FID6"
+			(at 246.38 142.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 246.38 143.5099 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 243.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 243.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "RTLS_UWB_Click"
+				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
+					(reference "FID6")
 					(unit 1)
 				)
 			)
@@ -749,7 +826,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d04095bf-3155-4464-8862-27f8484d90ad")
-		(property "Reference" "FID3"
+		(property "Reference" "FID4"
 			(at 218.44 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -808,7 +885,7 @@
 		(instances
 			(project "RTLS_UWB_Click"
 				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
-					(reference "FID3")
+					(reference "FID4")
 					(unit 1)
 				)
 			)
@@ -1290,7 +1367,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8c4a458-f1a7-4103-8489-bf8320b14479")
-		(property "Reference" "FID4"
+		(property "Reference" "FID5"
 			(at 228.6 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1349,7 +1426,7 @@
 		(instances
 			(project "RTLS_UWB_Click"
 				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
-					(reference "FID4")
+					(reference "FID5")
 					(unit 1)
 				)
 			)
