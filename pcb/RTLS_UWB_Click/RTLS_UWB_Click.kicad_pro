@@ -81,7 +81,36 @@
           "width": 0.3
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|100000000|79210000|3825fff4-8f1e-4ec9-8f78-ee418a1c76cb|d0c7c37c-770f-4fe4-a6e7-32f6149f80dc",
+          "Serigrafía de huella recortada por el borde: el módulo sobresale (antena) y los headers mikroBUS van al ras. Intencional."
+        ],
+        [
+          "silk_edge_clearance|100000000|97100000|3825fff4-8f1e-4ec9-8f78-ee418a1c76cb|1498c601-295e-48b8-a2fb-87af7eb6f900",
+          "Serigrafía de huella recortada por el borde: el módulo sobresale (antena) y los headers mikroBUS van al ras. Intencional."
+        ],
+        [
+          "silk_edge_clearance|103135000|50000000|296d850e-4736-4bbf-a64c-219dad2f6f74|0f00a78c-5e73-43c2-a500-2ca93ea68f25",
+          "Serigrafía de huella recortada por el borde: el módulo sobresale (antena) y los headers mikroBUS van al ras. Intencional."
+        ],
+        [
+          "silk_edge_clearance|122265000|50000000|296d850e-4736-4bbf-a64c-219dad2f6f74|d9980ae2-87d8-4ca1-b530-23a56fcac23d",
+          "Serigrafía de huella recortada por el borde: el módulo sobresale (antena) y los headers mikroBUS van al ras. Intencional."
+        ],
+        [
+          "silk_edge_clearance|125400000|76560000|193bc684-a7af-419b-8421-b1558396aed7|9e26fbc7-6e15-4a30-b336-d7d1a1d7cc5f",
+          "Serigrafía de huella recortada por el borde: el módulo sobresale (antena) y los headers mikroBUS van al ras. Intencional."
+        ],
+        [
+          "silk_edge_clearance|125400000|79210000|193bc684-a7af-419b-8421-b1558396aed7|0a6440b4-5f93-4223-9067-4c993a3f5923",
+          "Serigrafía de huella recortada por el borde: el módulo sobresale (antena) y los headers mikroBUS van al ras. Intencional."
+        ],
+        [
+          "silk_edge_clearance|125400000|97100000|193bc684-a7af-419b-8421-b1558396aed7|13530378-cfc2-4344-a030-39b27859dc86",
+          "Serigrafía de huella recortada por el borde: el módulo sobresale (antena) y los headers mikroBUS van al ras. Intencional."
+        ]
+      ],
       "meta": {
         "version": 2
       },
