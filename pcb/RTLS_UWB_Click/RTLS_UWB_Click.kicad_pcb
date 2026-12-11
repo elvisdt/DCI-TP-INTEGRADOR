@@ -17374,10 +17374,10 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Rev A"
-		(at 112.1 73.2 0)
+	(gr_text "Elvis De la Torre"
+		(at 112.8 68.7 0)
 		(layer "B.SilkS")
-		(uuid "567778c9-ed80-48a0-a673-9f2287115402")
+		(uuid "eaa50dd4-754c-4d8d-a20e-a3caecd2e7ef")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -17387,9 +17387,21 @@
 		)
 	)
 	(gr_text "DCI-2026-FIUBA"
-		(at 112.699999 71.65 0)
+		(at 112.8 70.25 0)
 		(layer "B.SilkS")
 		(uuid "677df2c2-1df7-4b34-883d-b347031975de")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Rev A"
+		(at 112.8 71.8 0)
+		(layer "B.SilkS")
+		(uuid "567778c9-ed80-48a0-a673-9f2287115402")
 		(effects
 			(font
 				(size 0.8 0.8)
