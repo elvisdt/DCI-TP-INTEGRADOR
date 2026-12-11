@@ -63,3 +63,12 @@
 (rule "Paso fino: alivio con 1 rayo"
 	(constraint min_resolved_spokes 1)
 	(condition "A.memberOfFootprint('J101') || A.memberOfFootprint('U101') || A.memberOfFootprint('U102')"))
+
+# --- 6. Alivio térmico en pads GND encerrados por pistas ---------------------
+# D304.1, C205.2 y el pad 38 de U201 quedan rodeados por pistas de potencia o
+# de señal y solo entra un rayo del plano; C205.2 y U201.38 tienen además pista
+# propia a GND. J201.3 y J302.8 (headers TH, se sueldan a mano) quedan con un
+# rayo por la densidad de pistas alrededor del header.
+(rule "GND encerrado: alivio con 1 rayo"
+	(constraint min_resolved_spokes 1)
+	(condition "(A.memberOfFootprint('D304') && A.Pad_Number == '1') || (A.memberOfFootprint('C205') && A.Pad_Number == '2') || (A.memberOfFootprint('U201') && A.Pad_Number == '38') || (A.memberOfFootprint('J201') && A.Pad_Number == '3') || (A.memberOfFootprint('J302') && A.Pad_Number == '8')"))
