@@ -4076,7 +4076,7 @@
 		(uuid "64586deb-929c-4167-9821-afc205ca0bc4")
 	)
 	(junction
-		(at 251.46 57.15)
+		(at 251.46 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6cb7a6d7-1e6b-4343-84b2-19baf2a5aceb")
@@ -4337,7 +4337,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 57.15) (xy 251.46 53.34)
+			(xy 251.46 54.61) (xy 251.46 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4347,7 +4347,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 39.37) (xy 90.17 49.53)
+			(xy 90.17 39.37) (xy 90.17 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4627,6 +4627,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 60.96) (xy 85.09 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fbaffce-5cd8-4b99-8678-b31d4ee15a93")
+	)
+	(wire
+		(pts
 			(xy 186.69 121.92) (xy 193.04 121.92)
 		)
 		(stroke
@@ -4707,7 +4717,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 59.69) (xy 251.46 63.5)
+			(xy 251.46 57.15) (xy 251.46 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4797,7 +4807,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 57.15) (xy 251.46 57.15)
+			(xy 254 54.61) (xy 251.46 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4857,7 +4867,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 57.15) (xy 246.38 57.15)
+			(xy 251.46 54.61) (xy 246.38 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4867,7 +4877,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 59.69) (xy 251.46 59.69)
+			(xy 254 57.15) (xy 251.46 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4927,7 +4937,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 54.61) (xy 100.33 54.61)
+			(xy 95.25 60.96) (xy 100.33 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4937,7 +4947,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 57.15) (xy 100.33 57.15)
+			(xy 95.25 63.5) (xy 100.33 63.5)
 		)
 		(stroke
 			(width 0)
@@ -5047,7 +5057,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 62.23) (xy 90.17 64.77)
+			(xy 90.17 68.58) (xy 90.17 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5087,6 +5097,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 63.5) (xy 85.09 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbeaeabc-1788-4db4-9d69-5ef1c86af0b2")
+	)
+	(wire
+		(pts
 			(xy 222.25 53.34) (xy 218.44 53.34)
 		)
 		(stroke
@@ -5105,46 +5125,6 @@
 		)
 		(uuid "fe400ebb-9afc-4a16-9092-0d5152e91497")
 	)
-	(wire
-		(pts
-			(xy 80.01 54.61) (xy 85.09 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fbaffce-5cd8-4b99-8678-b31d4ee15a93")
-	)
-	(wire
-		(pts
-			(xy 80.01 57.15) (xy 85.09 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbeaeabc-1788-4db4-9d69-5ef1c86af0b2")
-	)
-	(label "USB_D+"
-		(at 80.01 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d7d11f5a-827d-4c6f-b0bf-b5e11b0371d4")
-	)
-	(label "USB_D-"
-		(at 80.01 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "97e23b9a-50d9-4bb5-8c73-1b6bb6a6111c")
-	)
 	(label "USB_D+"
 		(at 57.15 57.15 0)
 		(effects
@@ -5154,6 +5134,16 @@
 			(justify left bottom)
 		)
 		(uuid "25ca8d90-d95b-4bb7-98eb-7899378e23ad")
+	)
+	(label "USB_D-"
+		(at 77.47 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97e23b9a-50d9-4bb5-8c73-1b6bb6a6111c")
 	)
 	(label "USB_D-"
 		(at 57.15 54.61 0)
@@ -5175,6 +5165,16 @@
 		)
 		(uuid "cf322b07-b80d-4c93-8466-27b78a90b7c6")
 	)
+	(label "USB_D+"
+		(at 77.47 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7d11f5a-827d-4c6f-b0bf-b5e11b0371d4")
+	)
 	(label "CC1"
 		(at 57.15 44.45 0)
 		(effects
@@ -5187,7 +5187,7 @@
 	)
 	(hierarchical_label "USB_N"
 		(shape bidirectional)
-		(at 100.33 57.15 0)
+		(at 100.33 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5198,7 +5198,7 @@
 	)
 	(hierarchical_label "USB_P"
 		(shape bidirectional)
-		(at 100.33 54.61 0)
+		(at 100.33 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5209,7 +5209,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 90.17 64.77 0)
+		(at 90.17 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5219,7 +5219,7 @@
 		(dnp no)
 		(uuid "03d2e828-86a4-4f0f-a9f2-06ffb3819629")
 		(property "Reference" "#PWR0411"
-			(at 90.17 71.12 0)
+			(at 90.17 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5230,7 +5230,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 90.17 68.58 0)
+			(at 90.17 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5240,7 +5240,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 64.77 0)
+			(at 90.17 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5251,7 +5251,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 64.77 0)
+			(at 90.17 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5262,7 +5262,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 90.17 64.77 0)
+			(at 90.17 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5499,7 +5499,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 251.46 63.5 0)
+		(at 251.46 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5510,7 +5510,7 @@
 		(fields_autoplaced yes)
 		(uuid "0e16ea72-179a-4696-b816-3a9dc91eb439")
 		(property "Reference" "#PWR020"
-			(at 251.46 69.85 0)
+			(at 251.46 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5521,7 +5521,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 251.46 68.58 0)
+			(at 251.46 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5531,7 +5531,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 63.5 0)
+			(at 251.46 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5542,7 +5542,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 63.5 0)
+			(at 251.46 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5553,7 +5553,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 251.46 63.5 0)
+			(at 251.46 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5895,7 +5895,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 90.17 54.61 0)
+		(at 90.17 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5905,7 +5905,7 @@
 		(dnp no)
 		(uuid "1d87632d-ca0b-41e8-92a1-a9f1b017a5ab")
 		(property "Reference" "U102"
-			(at 92.71 47.752 0)
+			(at 92.71 54.102 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5916,7 +5916,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 92.71 50.292 0)
+			(at 92.71 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5927,7 +5927,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 90.17 54.61 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5938,7 +5938,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 90.17 54.61 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5949,7 +5949,7 @@
 			)
 		)
 		(property "Description" "Proteccion ESD USB 2 lineas SOT-23-6"
-			(at 90.17 54.61 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5960,7 +5960,7 @@
 			)
 		)
 		(property "DNP" ""
-			(at 90.17 54.61 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5971,7 +5971,7 @@
 			)
 		)
 		(property "Manf" "STMicroelectronics"
-			(at 90.17 54.61 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5982,7 +5982,7 @@
 			)
 		)
 		(property "Manf#" "USBLC6-2SC6"
-			(at 90.17 54.61 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5993,7 +5993,7 @@
 			)
 		)
 		(property "Digikey#" "497-5235-1-ND"
-			(at 90.17 54.61 0)
+			(at 90.17 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7230,7 +7230,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 246.38 57.15 90)
+		(at 246.38 54.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7240,7 +7240,7 @@
 		(dnp no)
 		(uuid "5c7c3eea-6cd4-4159-944c-05255adbb394")
 		(property "Reference" "TP102"
-			(at 243.84 60.198 90)
+			(at 243.586 56.388 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7250,7 +7250,7 @@
 			)
 		)
 		(property "Value" "VBAT"
-			(at 243.84 62.23 90)
+			(at 243.84 58.166 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7260,7 +7260,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 246.38 57.15 0)
+			(at 246.38 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7271,7 +7271,7 @@
 			)
 		)
 		(property "Datasheet" "N/A (pad de prueba)"
-			(at 246.38 57.15 0)
+			(at 246.38 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7282,7 +7282,7 @@
 			)
 		)
 		(property "Description" "Pad de prueba VCC-BAT (batería)"
-			(at 246.38 57.15 0)
+			(at 246.38 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7293,7 +7293,7 @@
 			)
 		)
 		(property "DNP" ""
-			(at 246.38 57.15 0)
+			(at 246.38 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8930,7 +8930,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 251.46 53.34 0)
+		(at 251.46 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8940,7 +8940,7 @@
 		(dnp no)
 		(uuid "b1c383ab-ab51-42cc-a92b-154a0ad2f4d0")
 		(property "Reference" "#PWR019"
-			(at 251.46 57.15 0)
+			(at 251.46 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8951,7 +8951,7 @@
 			)
 		)
 		(property "Value" "VCC-BAT"
-			(at 251.46 49.53 0)
+			(at 251.46 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8961,7 +8961,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 53.34 0)
+			(at 251.46 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8972,7 +8972,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 53.34 0)
+			(at 251.46 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8983,7 +8983,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 251.46 53.34 0)
+			(at 251.46 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9714,7 +9714,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 259.08 57.15 0)
+		(at 259.08 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9725,7 +9725,7 @@
 		(fields_autoplaced yes)
 		(uuid "c7f2c67f-0758-46db-bd9c-2b615bae5463")
 		(property "Reference" "J102"
-			(at 261.62 57.1499 0)
+			(at 261.62 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9736,7 +9736,7 @@
 			)
 		)
 		(property "Value" "S2B-PH-SM4-TB"
-			(at 261.62 59.6899 0)
+			(at 261.62 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9747,7 +9747,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
-			(at 259.08 57.15 0)
+			(at 259.08 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9758,7 +9758,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 57.15 0)
+			(at 259.08 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9769,7 +9769,7 @@
 			)
 		)
 		(property "Description" "Conector bateria JST PH 2 pines 2mm SMD acodado"
-			(at 259.08 57.15 0)
+			(at 259.08 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9780,7 +9780,7 @@
 			)
 		)
 		(property "Manf" "JST"
-			(at 259.08 57.15 0)
+			(at 259.08 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9791,7 +9791,7 @@
 			)
 		)
 		(property "Manf#" "S2B-PH-SM4-TB(LF)(SN)"
-			(at 259.08 57.15 0)
+			(at 259.08 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9802,7 +9802,7 @@
 			)
 		)
 		(property "Digikey#" "455-S2B-PH-SM4-TBCT-ND"
-			(at 259.08 57.15 0)
+			(at 259.08 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
