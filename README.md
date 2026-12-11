@@ -30,7 +30,7 @@ Este repositorio contiene el trabajo práctico final para la asignatura de Dise�
 |---|---|---|---|
 | Default | señales | 0,20 / 0,15 mm | 0,7 / 0,3 mm |
 | Potencia | VUSB, VBUS, VCC-CHG, VCC-BAT, VCC, 3V3_LDO, 3V3, +5V | 0,50 / 0,25 mm | 0,8 / 0,4 mm |
-| USB | par USB (D±, P/N) | 0,30 mm, separación del par 0,20 mm | 0,7 / 0,3 mm |
+| USB | par USB (D±, P/N) | clase 0,30 mm; ruteado a 0,25 mm de ancho y 0,25 mm de separación (regla: 0,15–0,30 mm) | 0,7 / 0,3 mm |
 | GND | planos en ambas caras + vías de cosido | — | 0,7 / 0,3 mm |
 
 Otras decisiones: ángulos a 45°, par USB en B.Cu sobre plano continuo, debajo del módulo solo vías tapadas, cobre a 0,5 mm del borde y fiduciales en ambas caras. La serigrafía lleva solo rótulos funcionales, como el Click original; las referencias de los componentes están en las capas F.Fab y B.Fab (plano de montaje).
