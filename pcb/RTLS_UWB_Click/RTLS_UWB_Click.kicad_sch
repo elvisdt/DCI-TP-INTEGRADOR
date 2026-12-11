@@ -518,7 +518,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3759188e-118e-4f96-982f-56567917c92d")
-		(property "Reference" "FID1"
+		(property "Reference" "FID2"
 			(at 193.04 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -577,7 +577,7 @@
 		(instances
 			(project "RTLS_UWB_Click"
 				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
-					(reference "FID1")
+					(reference "FID2")
 					(unit 1)
 				)
 			)
@@ -595,7 +595,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51564f48-1456-428f-aa16-50a0ae2b2891")
-		(property "Reference" "FID2"
+		(property "Reference" "FID1"
 			(at 205.74 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -654,7 +654,7 @@
 		(instances
 			(project "RTLS_UWB_Click"
 				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
-					(reference "FID2")
+					(reference "FID1")
 					(unit 1)
 				)
 			)
@@ -749,7 +749,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a61c448-7256-443d-8d4a-cc5de6bf36cb")
-		(property "Reference" "FID6"
+		(property "Reference" "FID5"
 			(at 246.38 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -808,7 +808,7 @@
 		(instances
 			(project "RTLS_UWB_Click"
 				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
-					(reference "FID6")
+					(reference "FID5")
 					(unit 1)
 				)
 			)
@@ -826,7 +826,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d04095bf-3155-4464-8862-27f8484d90ad")
-		(property "Reference" "FID4"
+		(property "Reference" "FID6"
 			(at 218.44 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -885,7 +885,7 @@
 		(instances
 			(project "RTLS_UWB_Click"
 				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
-					(reference "FID4")
+					(reference "FID6")
 					(unit 1)
 				)
 			)
@@ -1367,7 +1367,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8c4a458-f1a7-4103-8489-bf8320b14479")
-		(property "Reference" "FID5"
+		(property "Reference" "FID4"
 			(at 228.6 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1426,7 +1426,7 @@
 		(instances
 			(project "RTLS_UWB_Click"
 				(path "/e910a4d7-6fd7-4f96-b138-5c89a5f4dffc"
-					(reference "FID5")
+					(reference "FID4")
 					(unit 1)
 				)
 			)
